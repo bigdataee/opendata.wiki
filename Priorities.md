@@ -1,4 +1,6 @@
-We want to add the most interesting datasets first. This is a list of datasets that are not yet available but are high-value/interesting to many people.
+We want to add the most interesting datasets first. This is a list of datasets that are not yet available in this library and are:
+* high-value/interesting to many people OR
+* easy to implement.
 
-* ...
+* [Andmestik kõigi rahvastikuregistri nimedega](https://opendata.riik.ee/dataset/andmestik_k-igi_rahvastikuregistri_nimedega)
 * ...
